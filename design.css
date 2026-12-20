@@ -1,0 +1,158 @@
+/* Design Styles for Employee Management System */
+body {
+    background-color: pink;
+    font-family: Arial;
+}
+
+/* Flexbox */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+/* Login Box */
+.login-box {
+    background-color: lightblue;
+    padding: 30px;
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Grid */
+form {
+    display: grid;
+    gap: 15px;
+}
+
+/* Hover */
+button:hover {
+    background-color: pink;
+}
+
+/* Button */
+button {
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .login-box {
+        width: 80%;
+    }
+}
+
+  /* EMPLOYEE MANAGEMENT SYSTEM */
+
+/* Background */
+.employee-page {
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+/* Heading */
+.employee-page h1 {
+    text-align: center;
+    color: #d46b91;
+}
+
+.employee-page h2 {
+    text-align: center;
+    color: #5686a5;
+}
+
+/* Form */
+.employee-page form {
+    background-color: white;
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Fieldset */
+.employee-page fieldset {
+    background-color: #fff0f5;
+    border: 2px solid pink;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Legend */
+.employee-page legend {
+    color: #d46b91;
+}
+
+/* Input */
+.employee-page input,
+.employee-page select,
+.employee-page textarea {
+    padding: 8px;
+    border: 1px solid lightblue;
+    border-radius: 5px;
+}
+
+/* Input Hover */
+.employee-page input:hover,
+.employee-page select:hover,
+.employee-page textarea:hover {
+    border-color: #d46b91;
+}
+
+/* Input Focus */
+.employee-page input:focus,
+.employee-page select:focus,
+.employee-page textarea:focus {
+    outline: 2px solid pink;
+}
+
+/* Submit Button */
+.employee-page input[type="submit"] {
+    background-color: pink;
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Reset Button */
+.employee-page input[type="reset"] {
+    background-color: lightblue;
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Submit Hover */
+.employee-page input[type="submit"]:hover {
+    background-color: #d46b91;
+    color: white;
+}
+
+/* Reset Hover */
+.employee-page input[type="reset"]:hover {
+    background-color: #5686a5;
+    color: white;
+}
+
+/* Fieldset Hover */
+.employee-page fieldset:hover {
+    border-color: #5686a5;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .employee-page form {
+        width: 90%;
+    }
+}
+/* FLEXBOX */
+.employee-page .employee-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

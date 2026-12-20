@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMPLOYEE MANAGEMENT SYSTEM</title>
+     <link rel="stylesheet" href="./design.css">
+    
+ 
+</head>
+ 
+    <body class="employee-page"> 
+     <h1 style=" text-align: center">EMPLOYEE MANAGEMENT </h1>
+    <h2 style="text-align: center;"> EMPLOYEE DETAILS</h2>
+     <form>
+         <!--1.  Personal  Details -->
+         <fieldset>  <legend><h4>1.Personal Details</h4></legend>
+             Full Name:
+        <input type="text">
+          <br><br>
+           Date of Birth:<input type="date" required>
+        <br><br>
+        Gender:
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+        </fieldset>
+         <!--2.  Contact Details -->
+             <fieldset><legend><h5>2.Contact details</h5></legend>
+        Email Address: <input type="email"  required>
+        <br><br>
+         Mobile Number:
+        <input type=placeholder="Enter mobile number" required>
+         Alternate Number:
+        <input type=placeholder="Enter alternate number">
+        <br><br>
+         City:
+        <input type="text">
+        <br><br>
+        State:
+        <input type="text" >
+        <br><br>
+
+        PIN Code:
+        <input type="text" >
+</fieldset>
+        <!-- 3. Job Details -->
+<fieldset>
+        <legend><h3>3. Job Details</h3></legend>
+
+        Job Position:
+        <select required>
+            <option value="">Select Job Position</option>
+            <option>full stack Developer</option>
+            <option>Embedded Systems Engineer</option>
+            <option>VLSI Design Engineer</option>
+            <option>Hardware Engineer</option>
+             </select>
+        <br><br> 
+        Job Type:
+        <input type="radio" name="type"> Full Time
+        <input type="radio" name="type"> Part Time
+        <input type="radio" name="type"> Internship
+        <br><br>
+        </fieldset>
+        <fieldset>
+           
+    <!-- 4.others  --> 
+ <fieldset> 
+     <legend><h6>4.Others</h6></legend>
+    LinkedIn Profile:
+    <input type="url"  >
+    <br><br>
+
+    GitHub Profile:
+    <input type="url"  >
+    <br><br>
+      
+            Projects Completed:
+    <br><br>
+    <textarea rows="4" cols="40"
+     ></textarea>
+    <br><br>
+     </form>
+</body>
+</html>
